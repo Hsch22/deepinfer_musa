@@ -1,0 +1,52 @@
+{
+  "protocol": "rdma",
+  "local_ip": "10.0.0.1",
+  "peer_host": "10.0.0.2",
+  "ib_dev": "mlx5_0",
+  "gpu_id": 0,
+  "ack_to_before": 0,
+  "ack_to_after": 0,
+  "delta_ack_to": 0,
+  "results": [
+    {
+      "size_mb": 1,
+      "parity": "PASS",
+      "sha16": "88550fef9b1930b1",
+      "min_ms": 0.046,
+      "p50_ms": 0.047,
+      "max_ms": 0.085,
+      "bw_GB_s": 22.31,
+      "est_8rail_GB_s": 178.47
+    },
+    {
+      "size_mb": 16,
+      "parity": "PASS",
+      "sha16": "1ab03eda6cfa4b49",
+      "min_ms": 0.449,
+      "p50_ms": 0.454,
+      "max_ms": 0.467,
+      "bw_GB_s": 36.93,
+      "est_8rail_GB_s": 295.47
+    },
+    {
+      "size_mb": 64,
+      "parity": "PASS",
+      "sha16": "9526835fcdce3cd1",
+      "min_ms": 1.996,
+      "p50_ms": 2.006,
+      "max_ms": 2.697,
+      "bw_GB_s": 33.45,
+      "est_8rail_GB_s": 267.64
+    },
+    {
+      "size_mb": 256,
+      "parity": "PASS",
+      "sha16": "60ffafa950cfeb7d",
+      "min_ms": 6.543,
+      "p50_ms": 7.56,
+      "max_ms": 7.605,
+      "bw_GB_s": 35.51,
+      "est_8rail_GB_s": 284.04
+    }
+  ]
+}

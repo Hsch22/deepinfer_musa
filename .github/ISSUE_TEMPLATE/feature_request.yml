@@ -1,0 +1,11 @@
+name: Feature / Model Support Request
+description: Propose a new MXFP4 MoE model recipe or MTT S5000 serving optimization
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      placeholder: "Describe the target model/workload and expected S5000 optimization"
+    validations:
+      required: true

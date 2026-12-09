@@ -1,0 +1,18 @@
+name: Bug Report
+description: Report a bug on MTT S5000 (MUSA / SGLang / MXFP4 MoE / PD Disaggregation)
+labels: ["bug"]
+body:
+  - type: textarea
+    id: env
+    attributes:
+      label: Hardware & Software Environment
+      placeholder: "MTT S5000 (mp_31), MUSA driver version, SGLang/MATE container tag, topology (1P:1D / 1P:2D)"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps & Error Log
+      placeholder: "Exact command, environment variables, and full traceback or JSON output"
+    validations:
+      required: true

@@ -1,0 +1,30 @@
+name: CI (Offline Unit Tests & Static Validation)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  offline-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install CPU PyTorch for quantization math unit tests
+        run: |
+          pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch
+      - name: Run offline unit & guard tests
+        run: |
+          python3 -m unittest discover -s tests/unit -v
+      - name: Validate shell scripts, Python syntax, and archived JSONs
+        run: |
+          bash -n recipes/deepseek_v41_flash/detect_roce_map.sh
+          bash -n recipes/deepseek_v41_flash/launch_worker.sh
+          bash -n recipes/deepseek_v41_flash/launch_pd_cluster.sh
+          python3 -m compileall -q deepinfer_musa scripts tests
+          test -s LICENSE
+          test -s NOTICE

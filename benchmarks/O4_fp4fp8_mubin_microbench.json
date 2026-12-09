@@ -1,0 +1,225 @@
+{
+  "parity": {
+    "gemv_vs_ref_T48": {
+      "cos": 0.999993,
+      "rel_l2": 0.003674,
+      "max_abs": 0.0312,
+      "finite": true
+    }
+  },
+  "max_m_probe": {
+    "64": {
+      "ok": true,
+      "vs_ref": {
+        "cos": 0.999018,
+        "rel_l2": 0.044313,
+        "max_abs": 0.2344,
+        "finite": true
+      },
+      "vs_gemv": {
+        "cos": 0.999016,
+        "rel_l2": 0.044356,
+        "max_abs": 0.25,
+        "finite": true
+      },
+      "bench": {
+        "min_ms": 1.414,
+        "p50_ms": 1.454,
+        "mean_ms": 1.463
+      }
+    },
+    "128": {
+      "ok": true,
+      "vs_ref": {
+        "cos": 0.999018,
+        "rel_l2": 0.044313,
+        "max_abs": 0.2344,
+        "finite": true
+      },
+      "vs_gemv": {
+        "cos": 0.999016,
+        "rel_l2": 0.044356,
+        "max_abs": 0.25,
+        "finite": true
+      },
+      "bench": {
+        "min_ms": 1.429,
+        "p50_ms": 1.465,
+        "mean_ms": 1.468
+      }
+    },
+    "256": {
+      "ok": true,
+      "vs_ref": {
+        "cos": 0.999018,
+        "rel_l2": 0.044313,
+        "max_abs": 0.2344,
+        "finite": true
+      },
+      "vs_gemv": {
+        "cos": 0.999016,
+        "rel_l2": 0.044356,
+        "max_abs": 0.25,
+        "finite": true
+      },
+      "bench": {
+        "min_ms": 1.471,
+        "p50_ms": 1.504,
+        "mean_ms": 1.503
+      }
+    }
+  },
+  "dspark_draft_E16": {
+    "cos": 0.999107,
+    "rel_l2": 0.042348,
+    "max_abs": 0.2031,
+    "finite": true
+  },
+  "zero_active": {
+    "max_abs_diff": 0.0
+  },
+  "musa_graph": {
+    "ok": true,
+    "max_abs_diff_vs_eager": 0.0
+  },
+  "decode_bench": {
+    "6": {
+      "max_m": 64,
+      "gemv": {
+        "min_ms": 2.665,
+        "p50_ms": 2.674,
+        "mean_ms": 2.697
+      },
+      "masked_mubin_eager": {
+        "min_ms": 0.887,
+        "p50_ms": 0.918,
+        "mean_ms": 0.917
+      },
+      "masked_mubin_graph": {
+        "min_ms": 0.89,
+        "p50_ms": 0.92,
+        "mean_ms": 0.913
+      },
+      "speedup_graph_vs_gemv": 2.91
+    },
+    "12": {
+      "max_m": 64,
+      "gemv": {
+        "min_ms": 5.222,
+        "p50_ms": 5.238,
+        "mean_ms": 5.251
+      },
+      "masked_mubin_eager": {
+        "min_ms": 1.03,
+        "p50_ms": 1.041,
+        "mean_ms": 1.044
+      },
+      "masked_mubin_graph": {
+        "min_ms": 1.025,
+        "p50_ms": 1.032,
+        "mean_ms": 1.031
+      },
+      "speedup_graph_vs_gemv": 5.08
+    },
+    "24": {
+      "max_m": 64,
+      "gemv": {
+        "min_ms": 10.344,
+        "p50_ms": 10.383,
+        "mean_ms": 10.384
+      },
+      "masked_mubin_eager": {
+        "min_ms": 1.255,
+        "p50_ms": 1.271,
+        "mean_ms": 1.27
+      },
+      "masked_mubin_graph": {
+        "min_ms": 1.296,
+        "p50_ms": 1.327,
+        "mean_ms": 1.332
+      },
+      "speedup_graph_vs_gemv": 7.82
+    },
+    "48": {
+      "max_m": 64,
+      "gemv": {
+        "min_ms": 20.59,
+        "p50_ms": 20.617,
+        "mean_ms": 20.627
+      },
+      "masked_mubin_eager": {
+        "min_ms": 1.348,
+        "p50_ms": 1.374,
+        "mean_ms": 1.373
+      },
+      "masked_mubin_graph": {
+        "min_ms": 1.357,
+        "p50_ms": 1.371,
+        "mean_ms": 1.373
+      },
+      "speedup_graph_vs_gemv": 15.04
+    },
+    "96": {
+      "max_m": 128,
+      "gemv": {
+        "min_ms": 41.091,
+        "p50_ms": 41.143,
+        "mean_ms": 41.146
+      },
+      "masked_mubin_eager": {
+        "min_ms": 1.364,
+        "p50_ms": 1.384,
+        "mean_ms": 1.386
+      },
+      "masked_mubin_graph": {
+        "min_ms": 1.38,
+        "p50_ms": 1.394,
+        "mean_ms": 1.397
+      },
+      "speedup_graph_vs_gemv": 29.51
+    }
+  },
+  "prefill_bench": {
+    "2048": {
+      "ok": true,
+      "parity": {
+        "cos": 0.999038,
+        "rel_l2": 0.043881,
+        "max_abs": 0.2578,
+        "finite": true
+      },
+      "o1b_dequant_per_expert": {
+        "min_ms": 12.741,
+        "p50_ms": 12.991,
+        "mean_ms": 12.937
+      },
+      "ragged_mubin": {
+        "min_ms": 5.724,
+        "p50_ms": 5.792,
+        "mean_ms": 5.786
+      },
+      "speedup": 2.24
+    },
+    "8192": {
+      "ok": true,
+      "parity": {
+        "cos": 0.999044,
+        "rel_l2": 0.043735,
+        "max_abs": 0.3789,
+        "finite": true
+      },
+      "o1b_dequant_per_expert": {
+        "min_ms": 25.947,
+        "p50_ms": 26.393,
+        "mean_ms": 26.452
+      },
+      "ragged_mubin": {
+        "min_ms": 16.001,
+        "p50_ms": 16.069,
+        "mean_ms": 16.07
+      },
+      "speedup": 1.64
+    }
+  },
+  "best_max_m": 64
+}

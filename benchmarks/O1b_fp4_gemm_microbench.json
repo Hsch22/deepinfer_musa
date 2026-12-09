@@ -1,0 +1,102 @@
+{
+  "dequant_parity": {
+    "e8m0_max_abs_diff": 0.0,
+    "fp32_max_abs_diff": 0.0
+  },
+  "benchmarks": {
+    "128": {
+      "T": 128,
+      "ref_gemv_ms": {
+        "min": 7.73,
+        "mean": 7.92
+      },
+      "candidates": {
+        "mate_psum_expert": {
+          "ok": false,
+          "error": "AssertionError('Not supported gemm mode.')"
+        },
+        "mate_per_expert": {
+          "ok": true,
+          "min_ms": 9.6,
+          "mean_ms": 9.86,
+          "speedup_vs_ref": 0.8,
+          "cosine_sim": 0.9999936,
+          "rel_l2": 0.003578,
+          "max_abs_diff": 16.0
+        },
+        "torch_mm_loop": {
+          "ok": true,
+          "min_ms": 10.17,
+          "mean_ms": 10.25,
+          "speedup_vs_ref": 0.77,
+          "cosine_sim": 0.9999937,
+          "rel_l2": 0.003577,
+          "max_abs_diff": 16.0
+        }
+      },
+      "zero_active_max_diff": 0.0
+    },
+    "2048": {
+      "T": 2048,
+      "ref_gemv_ms": {
+        "min": 121.11,
+        "mean": 121.53
+      },
+      "candidates": {
+        "mate_psum_expert": {
+          "ok": false,
+          "error": "AssertionError('Not supported gemm mode.')"
+        },
+        "mate_per_expert": {
+          "ok": true,
+          "min_ms": 10.05,
+          "mean_ms": 10.09,
+          "speedup_vs_ref": 12.04,
+          "cosine_sim": 0.9999937,
+          "rel_l2": 0.003583,
+          "max_abs_diff": 16.0
+        },
+        "torch_mm_loop": {
+          "ok": true,
+          "min_ms": 10.97,
+          "mean_ms": 11.09,
+          "speedup_vs_ref": 10.96,
+          "cosine_sim": 0.9999936,
+          "rel_l2": 0.003582,
+          "max_abs_diff": 16.0
+        }
+      }
+    },
+    "8192": {
+      "T": 8192,
+      "ref_gemv_ms": {
+        "min": 495.38,
+        "mean": 495.63
+      },
+      "candidates": {
+        "mate_psum_expert": {
+          "ok": false,
+          "error": "AssertionError('Not supported gemm mode.')"
+        },
+        "mate_per_expert": {
+          "ok": true,
+          "min_ms": 11.78,
+          "mean_ms": 11.84,
+          "speedup_vs_ref": 41.87,
+          "cosine_sim": 0.9999936,
+          "rel_l2": 0.003574,
+          "max_abs_diff": 16.0
+        },
+        "torch_mm_loop": {
+          "ok": true,
+          "min_ms": 12.4,
+          "mean_ms": 12.41,
+          "speedup_vs_ref": 39.92,
+          "cosine_sim": 0.9999936,
+          "rel_l2": 0.003574,
+          "max_abs_diff": 16.0
+        }
+      }
+    }
+  }
+}

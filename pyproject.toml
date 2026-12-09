@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepinfer-musa"
+version = "0.2.0"
+description = "General MXFP4 TCE MoE & PD-Disaggregated Inference Framework for Moore Threads MTT S5000 (mp_31), validated on DeepSeek-V4.1-Flash"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Sicheng Hu", email = "1765334532@qq.com"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+charts = ["matplotlib>=3.8", "numpy>=1.24"]
+
+[project.urls]
+Homepage = "https://github.com/Hsch22/deepinfer_musa"
+Repository = "https://github.com/Hsch22/deepinfer_musa"
+Issues = "https://github.com/Hsch22/deepinfer_musa/issues"
+
+[tool.setuptools.packages.find]
+include = ["deepinfer_musa*"]

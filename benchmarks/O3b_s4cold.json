@@ -1,0 +1,107 @@
+{
+  "tag": "O3b_s4cold",
+  "ts": "2026-12-04 19:30:36",
+  "judge_sha256": "a00cf5a37ab7cda1b8c8b3eeb5c823664f4148b29b41d7432764077644c9135e",
+  "url": "http://127.0.0.1:30000/v1",
+  "layout": {
+    "mode": "single_or_direct",
+    "server_info": {}
+  },
+  "hw_before": {
+    "vram_mib": [
+      65921,
+      65851,
+      65851,
+      65851,
+      65851,
+      65851,
+      65851,
+      65851
+    ],
+    "vram_max_mib": 65921,
+    "gpu_util_pct": [
+      35,
+      35,
+      35,
+      35,
+      34,
+      34,
+      33,
+      34
+    ],
+    "host_ram_used_gib": 1047.66,
+    "host_ram_avail_gib": 1219.64,
+    "roce_ack_to": {
+      "mlx5_0": 0,
+      "mlx5_1": 0,
+      "mlx5_4": 0,
+      "mlx5_5": 0,
+      "mlx5_6": 0,
+      "mlx5_7": 0,
+      "mlx5_8": 0,
+      "mlx5_11": 0
+    }
+  },
+  "s4_long_16k_c4": {
+    "ok": "4/4",
+    "errors": [],
+    "wall_s": 30.486,
+    "avg_prompt_tokens": 15446.8,
+    "avg_completion_tokens": 128.0,
+    "cached_tokens_total": 0,
+    "cache_hit_pct": 0.0,
+    "ttft_p50_ms": 20939.02,
+    "ttft_p95_ms": 21104.89,
+    "tpot_p50_ms": 69.82,
+    "tpot_p95_ms": 73.84,
+    "itl_p95_ms": 309.71,
+    "itl_max_ms": 323.05,
+    "agg_output_tps": 16.79,
+    "single_decode_tps_mean": 36.72
+  },
+  "hw_after": {
+    "vram_mib": [
+      73850,
+      76570,
+      73554,
+      74848,
+      73002,
+      73048,
+      75208,
+      73282
+    ],
+    "vram_max_mib": 76570,
+    "gpu_util_pct": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "host_ram_used_gib": 1049.72,
+    "host_ram_avail_gib": 1217.58,
+    "roce_ack_to": {
+      "mlx5_0": 0,
+      "mlx5_1": 0,
+      "mlx5_4": 0,
+      "mlx5_5": 0,
+      "mlx5_6": 0,
+      "mlx5_7": 0,
+      "mlx5_8": 0,
+      "mlx5_11": 0
+    }
+  },
+  "delta_roce_ack_to": {
+    "mlx5_4": 0,
+    "mlx5_5": 0,
+    "mlx5_6": 0,
+    "mlx5_11": 0,
+    "mlx5_0": 0,
+    "mlx5_1": 0,
+    "mlx5_7": 0,
+    "mlx5_8": 0
+  }
+}

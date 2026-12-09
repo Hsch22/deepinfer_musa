@@ -1,0 +1,13 @@
+deepinfer_musa
+Copyright 2026 Sicheng Hu
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-Party & Non-Redistribution Notice:
+- This repository contains original MXFP4 scale factorization, MP31 TCE FP4xFP8
+  MoE execution wrappers, PD-disaggregation guardrails, and frozen serving
+  evaluation utilities developed for Moore Threads MTT S5000 (mp_31).
+- This repository does NOT redistribute proprietary Moore Threads MUSA/MCCL/MATE
+  headers, libraries, or model weights. Users must supply their own MUSA runtime
+  and SGLang-MUSA / MATE environment on target hardware.
+- SGLang integration documentation references upstream SGLang (Apache-2.0).

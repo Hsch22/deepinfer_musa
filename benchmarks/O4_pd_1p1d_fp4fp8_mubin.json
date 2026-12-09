@@ -1,0 +1,382 @@
+{
+  "tag": "O4_pd_fp4fp8_mubin_p0_swa",
+  "ts": "2026-12-04 20:45:22",
+  "judge_sha256": "a00cf5a37ab7cda1b8c8b3eeb5c823664f4148b29b41d7432764077644c9135e",
+  "url": "http://127.0.0.1:30000/v1",
+  "layout": {
+    "mode": "single_or_direct",
+    "server_info": {}
+  },
+  "hw_before": {
+    "vram_mib": [
+      74740,
+      74670,
+      74952,
+      74670,
+      74916,
+      74670,
+      74670,
+      74670
+    ],
+    "vram_max_mib": 74952,
+    "gpu_util_pct": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "host_ram_used_gib": 1049.02,
+    "host_ram_avail_gib": 1218.28,
+    "roce_ack_to": {
+      "mlx5_0": 0,
+      "mlx5_1": 0,
+      "mlx5_4": 0,
+      "mlx5_5": 0,
+      "mlx5_6": 0,
+      "mlx5_7": 0,
+      "mlx5_8": 0,
+      "mlx5_11": 0
+    }
+  },
+  "gate1_correctness": {
+    "text_pass": "12/12",
+    "text_all_pass": true,
+    "vision_skipped": false,
+    "vision_pass": "3/3",
+    "vision_all_pass": true,
+    "text_results": [
+      {
+        "id": "t01_arith",
+        "ok": true,
+        "http": 200,
+        "s": 0.365,
+        "sha16": "a934c244755c66ae",
+        "reply": "391"
+      },
+      {
+        "id": "t02_arith2",
+        "ok": true,
+        "http": 200,
+        "s": 0.392,
+        "sha16": "954f95d35f507b3a",
+        "reply": "2347"
+      },
+      {
+        "id": "t03_gsm1",
+        "ok": true,
+        "http": 200,
+        "s": 0.913,
+        "sha16": "e222fbf9474a4f02",
+        "reply": "Let's go step by step.  \n\nStart: 48 apples  \nSells 19 in the morning: 48 − 19 = 29 apples  \nReceives 25 more in the afternoon: 29 + 25 = 54 apples  \n\nAnswer: 54"
+      },
+      {
+        "id": "t04_gsm2",
+        "ok": true,
+        "http": 200,
+        "s": 1.563,
+        "sha16": "9beddc8abbbc3697",
+        "reply": "Let's calculate step by step.\n\n**First part of the journey:**\n- Speed = 90 km/h\n- Time = 2.5 hours  \n- Distance = \\( 90 \\times 2.5 = 225 \\) km\n\n**Second part of"
+      },
+      {
+        "id": "t05_logic",
+        "ok": true,
+        "http": 200,
+        "s": 0.373,
+        "sha16": "85a39ab345d672ff",
+        "reply": "Yes"
+      },
+      {
+        "id": "t06_code",
+        "ok": true,
+        "http": 200,
+        "s": 0.416,
+        "sha16": "5a591df4239ca500",
+        "reply": "sq = lambda x: x * x"
+      },
+      {
+        "id": "t07_json",
+        "ok": true,
+        "http": 200,
+        "s": 0.419,
+        "sha16": "af037b2584a0d731",
+        "reply": "{\"status\":\"ok\",\"count\":7}"
+      },
+      {
+        "id": "t08_zh_arith",
+        "ok": true,
+        "http": 200,
+        "s": 0.368,
+        "sha16": "6c658ee83fb7e812",
+        "reply": "113"
+      },
+      {
+        "id": "t09_zh_phys",
+        "ok": true,
+        "http": 200,
+        "s": 0.753,
+        "sha16": "8b7792767724beec",
+        "reply": "因为真空中没有空气阻力，所有物体只受引力作用，而引力产生的加速度与物体质量无关。"
+      },
+      {
+        "id": "t10_sort",
+        "ok": true,
+        "http": 200,
+        "s": 0.471,
+        "sha16": "1f0b49fe8b326f7f",
+        "reply": "3, 7, 19, 25, 42"
+      },
+      {
+        "id": "t11_prime",
+        "ok": true,
+        "http": 200,
+        "s": 0.457,
+        "sha16": "428cb33a87274278",
+        "reply": "2, 3, 5, 7, 11"
+      },
+      {
+        "id": "t12_needle",
+        "ok": true,
+        "http": 200,
+        "s": 0.38,
+        "sha16": "e2149907c14c003f",
+        "reply": "COBALT-749"
+      }
+    ],
+    "vision_results": [
+      {
+        "id": "v01_red",
+        "ok": true,
+        "http": 200,
+        "s": 1.344,
+        "reply": "红色"
+      },
+      {
+        "id": "v02_blue",
+        "ok": true,
+        "http": 200,
+        "s": 0.414,
+        "reply": "蓝色"
+      },
+      {
+        "id": "v03_split_green_yellow",
+        "ok": true,
+        "http": 200,
+        "s": 0.441,
+        "reply": "左边是绿色，右边是黄色。"
+      }
+    ]
+  },
+  "s1_single": {
+    "official_invocation_3": {
+      "ok": "1/1",
+      "errors": [],
+      "wall_s": 3.611,
+      "avg_prompt_tokens": 1995.0,
+      "avg_completion_tokens": 256.0,
+      "cached_tokens_total": 0,
+      "cache_hit_pct": 0.0,
+      "ttft_p50_ms": 494.14,
+      "ttft_p95_ms": 494.14,
+      "tpot_p50_ms": 12.22,
+      "tpot_p95_ms": 12.22,
+      "itl_p95_ms": 49.81,
+      "itl_max_ms": 54.99,
+      "agg_output_tps": 70.9,
+      "single_decode_tps_mean": 81.82,
+      "invocation": 3
+    },
+    "all_invocations": [
+      {
+        "ok": "1/1",
+        "errors": [],
+        "wall_s": 3.218,
+        "avg_prompt_tokens": 2035.0,
+        "avg_completion_tokens": 256.0,
+        "cached_tokens_total": 0,
+        "cache_hit_pct": 0.0,
+        "ttft_p50_ms": 495.35,
+        "ttft_p95_ms": 495.35,
+        "tpot_p50_ms": 10.68,
+        "tpot_p95_ms": 10.68,
+        "itl_p95_ms": 47.67,
+        "itl_max_ms": 53.68,
+        "agg_output_tps": 79.56,
+        "single_decode_tps_mean": 93.67,
+        "invocation": 1
+      },
+      {
+        "ok": "1/1",
+        "errors": [],
+        "wall_s": 4.025,
+        "avg_prompt_tokens": 1985.0,
+        "avg_completion_tokens": 256.0,
+        "cached_tokens_total": 0,
+        "cache_hit_pct": 0.0,
+        "ttft_p50_ms": 494.65,
+        "ttft_p95_ms": 494.65,
+        "tpot_p50_ms": 13.85,
+        "tpot_p95_ms": 13.85,
+        "itl_p95_ms": 48.5,
+        "itl_max_ms": 55.42,
+        "agg_output_tps": 63.6,
+        "single_decode_tps_mean": 72.22,
+        "invocation": 2
+      },
+      {
+        "ok": "1/1",
+        "errors": [],
+        "wall_s": 3.611,
+        "avg_prompt_tokens": 1995.0,
+        "avg_completion_tokens": 256.0,
+        "cached_tokens_total": 0,
+        "cache_hit_pct": 0.0,
+        "ttft_p50_ms": 494.14,
+        "ttft_p95_ms": 494.14,
+        "tpot_p50_ms": 12.22,
+        "tpot_p95_ms": 12.22,
+        "itl_p95_ms": 49.81,
+        "itl_max_ms": 54.99,
+        "agg_output_tps": 70.9,
+        "single_decode_tps_mean": 81.82,
+        "invocation": 3
+      }
+    ]
+  },
+  "s2_staggered_c8": {
+    "ok": "8/8",
+    "errors": [],
+    "wall_s": 12.037,
+    "avg_prompt_tokens": 2000.8,
+    "avg_completion_tokens": 256.0,
+    "cached_tokens_total": 0,
+    "cache_hit_pct": 0.0,
+    "ttft_p50_ms": 3508.12,
+    "ttft_p95_ms": 4144.86,
+    "tpot_p50_ms": 21.75,
+    "tpot_p95_ms": 27.54,
+    "itl_p95_ms": 88.37,
+    "itl_max_ms": 104.96,
+    "agg_output_tps": 170.14,
+    "single_decode_tps_mean": 47.86
+  },
+  "s3_prefix_gt64k": {
+    "round1_cold": {
+      "ok": "12/12",
+      "errors": [],
+      "wall_s": 21.45,
+      "avg_prompt_tokens": 8311.9,
+      "avg_completion_tokens": 32.0,
+      "cached_tokens_total": 0,
+      "cache_hit_pct": 0.0,
+      "ttft_p50_ms": 1361.54,
+      "ttft_p95_ms": 1375.63,
+      "tpot_p50_ms": 12.61,
+      "tpot_p95_ms": 17.01,
+      "itl_p95_ms": 55.09,
+      "itl_max_ms": 62.38,
+      "agg_output_tps": 17.9,
+      "single_decode_tps_mean": 75.91
+    },
+    "round2_replay": {
+      "ok": "12/12",
+      "errors": [],
+      "wall_s": 10.565,
+      "avg_prompt_tokens": 8310.9,
+      "avg_completion_tokens": 32.0,
+      "cached_tokens_total": 0,
+      "cache_hit_pct": 0.0,
+      "ttft_p50_ms": 339.65,
+      "ttft_p95_ms": 341.93,
+      "tpot_p50_ms": 18.71,
+      "tpot_p95_ms": 20.33,
+      "itl_p95_ms": 55.35,
+      "itl_max_ms": 61.01,
+      "agg_output_tps": 36.35,
+      "single_decode_tps_mean": 62.9
+    },
+    "early_6_evicted_ttft_p50_r1_ms": 1345.51,
+    "early_6_evicted_ttft_p50_r2_ms": 335.04,
+    "overall_ttft_speedup": 4.01,
+    "early_6_ttft_speedup": 4.02,
+    "r2_per_session_ttft_ms": [
+      300.8,
+      449.6,
+      339.6,
+      335.0,
+      313.2,
+      341.5,
+      341.9,
+      340.7,
+      305.3,
+      337.4,
+      340.5,
+      332.6
+    ]
+  },
+  "s4_long_16k_c4": {
+    "ok": "4/4",
+    "errors": [],
+    "wall_s": 5.378,
+    "avg_prompt_tokens": 15446.8,
+    "avg_completion_tokens": 128.0,
+    "cached_tokens_total": 0,
+    "cache_hit_pct": 0.0,
+    "ttft_p50_ms": 1039.75,
+    "ttft_p95_ms": 1538.81,
+    "tpot_p50_ms": 29.57,
+    "tpot_p95_ms": 30.22,
+    "itl_p95_ms": 86.36,
+    "itl_max_ms": 98.04,
+    "agg_output_tps": 95.2,
+    "single_decode_tps_mean": 42.47
+  },
+  "hw_after": {
+    "vram_mib": [
+      74764,
+      74694,
+      74976,
+      74694,
+      74940,
+      74694,
+      74694,
+      74694
+    ],
+    "vram_max_mib": 74976,
+    "gpu_util_pct": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "host_ram_used_gib": 1049.42,
+    "host_ram_avail_gib": 1217.89,
+    "roce_ack_to": {
+      "mlx5_0": 0,
+      "mlx5_1": 0,
+      "mlx5_4": 0,
+      "mlx5_5": 0,
+      "mlx5_6": 0,
+      "mlx5_7": 0,
+      "mlx5_8": 0,
+      "mlx5_11": 0
+    }
+  },
+  "delta_roce_ack_to": {
+    "mlx5_4": 0,
+    "mlx5_11": 0,
+    "mlx5_8": 0,
+    "mlx5_5": 0,
+    "mlx5_6": 0,
+    "mlx5_0": 0,
+    "mlx5_1": 0,
+    "mlx5_7": 0
+  }
+}
